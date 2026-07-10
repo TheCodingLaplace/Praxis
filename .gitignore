@@ -1,0 +1,6 @@
+# textfile manualy created to exclude from git snapshots the non-needed archives and directories.
+
+
+.venv/
+__pycache__/
+project-to-do.txt 
